@@ -1,1 +1,1 @@
-# Github Blog - Syed Nasar
+# Github Blog
